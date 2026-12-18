@@ -2,7 +2,7 @@
 
 I build REST APIs with **Java, Spring Boot, and MySQL**. My work ranges from tracking medicine batches to controlling which sales records a user can access.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/shantanu35/) · [Try the PharmaPulse SQL example](https://github.com/shantzanu/Pharma-Pulse#try-the-expiry-query)
+**[View my portfolio](https://shantzanu.github.io/)** · [Connect on LinkedIn](https://www.linkedin.com/in/shantanu35/) · [Try the PharmaPulse SQL example](https://github.com/shantzanu/Pharma-Pulse#try-the-expiry-query)
 
 ## Projects
 
